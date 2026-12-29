@@ -1,0 +1,22 @@
+[package]
+name = "rustify"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight, multi-level Rust installer for replacing native Windows apps with open-source Rust alternatives."
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
