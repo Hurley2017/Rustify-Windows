@@ -1,0 +1,10 @@
+# Downloaded installers and temporary files
+downloads/
+*.log
+*.tmp
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

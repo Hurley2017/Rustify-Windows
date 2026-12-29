@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "project": "Rustify-Windows",
+  "apps": [
+    {
+      "id": "rustyfiles",
+      "name": "Rustyfiles",
+      "replaces": "File Explorer (explorer.exe)",
+      "category": "Core Shell",
+      "repo": "gelenmedya/rustyfiles",
+      "homepage": "https://rustyfiles.com",
+      "description": "High-performance Rust file manager with tabs, dual panes, Quick Look previews, archive browsing, bulk rename, and Git status integration.",
+      "enabled": true,
+      "checksumAsset": null,
+      "assets": {
+        "x64": {
+          "setup": "^rustyfiles-win-Setup\\.exe$",
+          "portable": "^rustyfiles-win-Portable\\.zip$"
+        },
+        "arm64": {
+          "setup": "^rustyfiles-win-arm64-Setup\\.exe$",
+          "portable": "^rustyfiles-win-arm64-Portable\\.zip$"
+        }
+      },
+      "notes": "Supports both standard setup and portable ZIP builds for Windows x64 and ARM64."
+    },
+    {
+      "id": "anything",
+      "name": "Anything",
+      "replaces": "Windows Search",
+      "category": "Search & Indexing",
+      "repo": "PierrunoYT/Anything",
+      "homepage": "https://github.com/PierrunoYT/Anything",
+      "description": "Everything-style desktop search engine written in Rust with fast NTFS MFT indexing, live USN Journal updates, global Alt+Space bar, and inline previews.",
+      "enabled": true,
+      "checksumAsset": "^SHA256SUMS$",
+      "assets": {
+        "x64": {
+          "setup": "^anything-.*-windows-x64-setup\\.exe$",
+          "portable": null
+        },
+        "arm64": {
+          "setup": null,
+          "portable": null
+        }
+      },
+      "notes": "Currently ships a Windows x64 setup installer only. Enable Fast NTFS indexing inside the app settings after install."
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "replaces": "Task Manager (taskmgr.exe)",
+      "category": "System Monitoring",
+      "repo": "Ray-lea/Argus",
+      "homepage": "https://argustask.com",
+      "description": "Native GPU-drawn Windows task manager in Rust with 30-day performance history, file-lock finder, port viewer, SMART disk health, and per-process disk I/O.",
+      "enabled": true,
+      "checksumAsset": "^SHA256SUMS\\.txt$",
+      "assets": {
+        "x64": {
+          "setup": "^Argus_.*_x64-setup\\.exe$",
+          "portable": "^Argus_.*_x64\\.exe$"
+        },
+        "arm64": {
+          "setup": "^Argus_.*_arm64-setup\\.exe$",
+          "portable": "^Argus_.*_arm64\\.exe$"
+        }
+      },
+      "notes": "Supports both setup installer and standalone portable EXE for Windows x64 and ARM64."
+    }
+  ],
+  "planned": [
+    {
+      "id": "device-manager",
+      "replaces": "Device Manager (devmgmt.msc)",
+      "category": "System Management",
+      "status": "deferred",
+      "candidates": [
+        "mosyahi/mydevice",
+        "orinimron123/DriverExplorer"
+      ],
+      "notes": "Few true drop-in Rust replacements exist today; deferred for a future phase."
+    }
+  ]
+}
